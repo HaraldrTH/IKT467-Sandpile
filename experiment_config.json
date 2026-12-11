@@ -1,0 +1,23 @@
+{
+    "additions": "10000",
+    "algorithm": "active",
+    "analyticsMs": "1500",
+    "excessMax": "5",
+    "excessMin": "1",
+    "geometries": "cubic6,fcc12",
+    "initialCsv": "",
+    "liveAnalytics": "true",
+    "maxMemoryMiB": "1024",
+    "metrics": "duration,distance,topplings,toppled_cells,peak_topples",
+    "outputMode": "compact",
+    "outputRoot": "results",
+    "progressMs": "500",
+    "progressTrials": "250",
+    "saveEvery": "1000",
+    "seed": "12345",
+    "sequenceCsv": "",
+    "sizes": "50",
+    "thresholdMode": "relative",
+    "thresholds": "1",
+    "trials": "10"
+}
